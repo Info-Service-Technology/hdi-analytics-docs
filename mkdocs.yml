@@ -1,0 +1,17 @@
+site_name: HDI Analytics Docs
+site_description: Documentação pública do HDI Analytics
+site_url: https://info-service-technology.github.io/hdi-analytics-docs/
+
+theme:
+  name: material
+  language: pt-BR
+
+nav:
+  - Início: index.md
+  - Visão geral: visao-geral.md
+  - Funcionalidades: funcionalidades.md
+  - Módulos: modulos.md
+  - Dados e qualidade: dados.md
+  - Arquitetura: arquitetura.md
+  - Segurança e LGPD: seguranca-lgpd.md
+  - Roadmap: roadmap.md
