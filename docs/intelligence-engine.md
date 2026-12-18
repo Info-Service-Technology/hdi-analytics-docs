@@ -59,9 +59,14 @@ experimental V2 verificou:
 - 468 observações distintas.
 - Zero divergências internas no recorte avaliado.
 
-A regressão do backend registrada na etapa de homologação
-apresentou 2.093 testes aprovados e cinco testes ignorados
-por ausência de evidência local aprovada.
+A validação integrada final, realizada em 18/12/2026,
+registrou 2.211 testes Pytest aprovados, 113 testes unittest
+e 14 testes de frontend aprovados.
+
+Cinco testes dependentes de evidências locais Gold
+permaneceram ignorados. A cobertura de código do
+Intelligence Engine atingiu 99,75%, índice que não
+representa a precisão das estimativas epidemiológicas.
 
 Esses resultados demonstram consistência técnica no escopo
 avaliado, mas não certificam a completude epidemiológica
@@ -104,8 +109,17 @@ A homologação técnica em ambiente de desenvolvimento
 não representa autorização para publicação oficial
 das previsões ou utilização operacional do modelo.
 
-A integração definitiva dos novos endpoints, documentação
-OpenAPI/Swagger e interface V2 permanece pendente.
+A integração experimental V2 foi concluída e homologada
+em ambiente local de desenvolvimento, incluindo:
+
+- API autenticada e controle territorial.
+- Documentação OpenAPI/Swagger.
+- Interface integrada ao HDI, preservando a V1.
+- Avaliação retrospectiva de 2025 e de janeiro a junho
+  de 2026, com dados preliminares.
+
+A validação prospectiva, a publicação oficial das
+previsões e a utilização operacional permanecem pendentes.
 
 O motor foi concebido para apoiar a decisão humana,
 e não substituir profissionais ou gestores de saúde.
