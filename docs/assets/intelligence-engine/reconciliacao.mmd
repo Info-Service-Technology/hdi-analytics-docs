@@ -1,0 +1,8 @@
+flowchart TD
+    A["Dados nacionais SINAN"] --> B["Tratamento e validacao"]
+    B --> C["Observacoes HDI"]
+    D["Fonte estadual SES-RJ"] --> E["Totais oficiais"]
+    C --> F["Comparacao por mes e territorio"]
+    E --> F
+    F --> G["Divergencias documentadas"]
+    G --> H["Investigacao metodologica"]
