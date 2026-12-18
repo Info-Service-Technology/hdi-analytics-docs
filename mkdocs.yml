@@ -13,5 +13,6 @@ nav:
   - Módulos: modulos.md
   - Dados e qualidade: dados.md
   - Arquitetura: arquitetura.md
+  - HDI Intelligence Engine: intelligence-engine.md
   - Segurança e LGPD: seguranca-lgpd.md
   - Roadmap: roadmap.md

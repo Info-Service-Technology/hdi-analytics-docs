@@ -1,0 +1,11 @@
+flowchart TD
+    A["Fontes oficiais de dados"] --> B["Bronze - SOR"]
+    B --> C["Prata - SOT"]
+    C --> D["Ouro - SPEC"]
+    D --> E["HDI Intelligence Engine"]
+    E --> F["Estimativas e incerteza"]
+    F --> G["Apoio a decisao dos gestores"]
+    H["Governanca e qualidade"] --> B
+    H --> C
+    H --> D
+    H --> E

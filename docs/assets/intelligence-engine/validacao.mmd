@@ -1,0 +1,9 @@
+flowchart TD
+    A["Series historicas"] --> B["Modelagem preditiva"]
+    B --> C["Estimativas retrospectivas"]
+    C --> D["Comparacao com observacoes"]
+    D --> E["Metricas e intervalos"]
+    E --> F{"Controles tecnicos"}
+    F -->|Aprovados| G["Produto experimental"]
+    F -->|Reprovados| H["Investigacao"]
+    G --> I["Validacao operacional futura"]
